@@ -39,9 +39,6 @@ body {
     color: #fff;
 }
 
-/* ==========================================================================
-   2. КРУГЛИЙ СКАРЛ-КАТАЛОГ (ІКОНКИ)
-   ========================================================================== */
 .scroll-catalog {
     display: flex;
     justify-content: center;
@@ -51,11 +48,11 @@ body {
     border-bottom: 1px solid #e0e0e0;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
-    scrollbar-width: none; /* Приховує скролбар у Firefox */
+    scrollbar-width: none; 
 }
 
 .scroll-catalog::-webkit-scrollbar {
-    display: none; /* Приховує скролбар у Chrome/Safari */
+    display: none;
 }
 
 .catalog-item {
@@ -103,9 +100,6 @@ body {
     transition: filter 0.3s ease;
 }
 
-/* ==========================================================================
-   3. ВЕЛИКИЙ ГОЛОВНИЙ БАНЕР (HERO)
-   ========================================================================== */
 .hero-single-banner {
     position: relative;
     width: 100%;
@@ -173,9 +167,6 @@ body {
     opacity: 0.8;
 }
 
-/* ==========================================================================
-   4. ВЕЛИКІ КАТЕГОРІЇ З ПРОКРУТКОЮ ВБІК (PC ВЕРСІЯ)
-   ========================================================================== */
 .horizontal-categories {
     display: flex;
     flex-wrap: nowrap;
@@ -184,7 +175,7 @@ body {
     gap: 20px;
     padding: 40px;
     background: #fff;
-    scrollbar-width: none; /* Приховує скролбар */
+    scrollbar-width: none;
 }
 
 .horizontal-categories::-webkit-scrollbar {
@@ -192,7 +183,7 @@ body {
 }
 
 .cat-card {
-    flex: 0 0 calc(33.333% - 14px); /* На ПК показуємо рівномірно 3 великі картки */
+    flex: 0 0 calc(33.333% - 14px); 
     min-width: 280px;
     position: relative;
     aspect-ratio: 1 / 1;
@@ -237,19 +228,14 @@ body {
     padding-bottom: 2px;
 }
 
-/* ============================================================
-   БЛОК "ВІДКРИВАЙ НОВЕ" (NEW COLLECTION) — ПОВНА АДАПТАЦІЯ
-   ============================================================ */
-
-/* 1. Основні налаштування секції */
 .new-collection {
-    padding: 60px 20px; /* Відступи зверху/знизу та по боках */
-    max-width: 1200px;  /* Максимальна ширина контейнера на ПК */
-    margin: 0 auto;     /* Центрування контейнера */
+    padding: 60px 20px; 
+    max-width: 1200px;  
+    margin: 0 auto;     
     background-color: #fff;
 }
 
-/* 2. Заголовки */
+
 .section-title {
     text-align: center;
     font-size: 32px;
@@ -281,44 +267,37 @@ body {
     flex-direction: column;
     position: relative;
     
-    /* КЛЮЧОВЕ ВИПРАВЛЕННЯ: Додаємо рамку початково, але робимо її колір прозорим.
-       Тепер розмір картки вже включає ці 1px, і при наведенні нічого не посунеться. */
     border: 1px solid rgba(0, 0, 0, 0); 
     
-    transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Плавно змінюємо тільки колір та тінь */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease; 
 }
 
-/* Ефект при наведенні: просто змінюємо колір вже існуючої рамки */
 .product-card:hover {
-    border-color: #000000; /* Змінюємо прозорий колір на чорний */
-    box-shadow: 0 5px 15px rgba(0,0,0,0.1); /* Залишаємо легку тінь для ефекту */
+    border-color: #000000; 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
     cursor: pointer;
 }
 
-/* 5. БЛОК З ЗОБРАЖЕННЯМ — РОБИМО ЙОГО КВАДРАТНИМ */
 .product-img {
     position: relative;
     width: 100%;
-    /* Створюємо квадратний контейнер */
     aspect-ratio: 1 / 1; 
-    overflow: hidden; /* Ховаємо все, що виходить за межі квадрата */
+    overflow: hidden; 
     background-color: #f9f9f9;
 }
 
-/* 6. САМЕ ЗОБРАЖЕННЯ (ФІКС ІСПРАВЛЕННЯ!) */
 .product-img img {
     width: 100% !important;
     height: 100% !important;
-    object-fit: cover !important; /* Вписує фото в квадрат без деформації */
+    object-fit: cover !important; 
     display: block;
     transition: transform 0.5s ease;
 }
 
 .product-card:hover .product-img img {
-    transform: scale(1.05); /* Легке збільшення при наведенні */
+    transform: scale(1.05);
 }
 
-/* 7. Бейджі (NEW, CLUB) */
 .badge {
     position: absolute;
     top: 10px;
@@ -336,18 +315,17 @@ body {
 }
 
 .badge.club {
-    left: 60px; /* Відступ, якщо бейджів два */
+    left: 60px;
     background-color: #111;
     color: #fff;
 }
 
-/* 8. ІНФОРМАЦІЯ ПРО ТОВАР */
 .product-info {
     padding: 20px 15px;
     text-align: left;
     display: flex;
     flex-direction: column;
-    flex-grow: 1; /* Заповнює простір, щоб ціна була внизу */
+    flex-grow: 1; 
 }
 
 .product-info h3 {
@@ -368,35 +346,29 @@ body {
 .price {
     font-size: 16px;
     font-weight: 700;
-    color: #b30000; /* Червоний колір ціни */
+    color: #b30000;
 }
 
-
-/* ============================================================
-   АДАПТАЦІЯ ПІД ТЕЛЕФОНИ (Екрани менше 768px)
-   ============================================================ */
 @media (max-width: 768px) {
     .new-collection {
-        padding: 40px 10px; /* Менші відступи по боках */
+        padding: 40px 10px; 
     }
 
     .section-title {
-        font-size: 24px; /* Менший заголовок */
+        font-size: 24px; 
     }
 
-    /* ПЕРЕБУДОВУЄМО СІТКУ У 2 КОЛОНКИ */
     .product-grid {
-        grid-template-columns: repeat(2, 1fr); /* 2 колонки на телефоні */
-        gap: 10px; /* Менший простір між картками */
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px; 
     }
 
-    /* Налаштування інформації для мобільних */
     .product-info {
         padding: 15px 10px;
     }
 
     .product-info h3 {
-        font-size: 12px; /* Менший шрифт */
+        font-size: 12px; 
     }
 
     .product-info p {
@@ -407,15 +379,13 @@ body {
         font-size: 14px;
     }
 }
-/* ==========================================================================
-   6. ПРОМО-БАНЕРИ ТА СЕРТИФІКАТ (ОБ'ЄДНАНІ)
-   ========================================================================== */
+
 .promo-banners {
     display: flex;
     padding: 40px;
     gap: 25px;
     background-color: #fff;
-    align-items: stretch; /* Зберігає однакову висоту для обох блоків */
+    align-items: stretch; 
 }
 
 .promo-card {
@@ -477,7 +447,6 @@ body {
     opacity: 0.9;
 }
 
-/* СЕРТИФІКАТ З ОХАЙНИМ ДИЗАЙНОМ */
 .certificate-banner {
     background-color: #ededed;
     padding: 30px;
@@ -491,7 +460,7 @@ body {
 
 .certificate-content {
     width: 100%;
-    max-width: 440px; /* Акуратна ширина на комп'ютері */
+    max-width: 440px; 
     background-color: #ffffff;
     box-shadow: 0 4px 15px rgba(0,0,0,0.06);
     border-radius: 8px;
@@ -554,7 +523,6 @@ body {
     background-color: #e6d3c3;
 }
 
-/* ТЕКСТ УМОВ (ІНФО-БАР) */
 .bottom-section {
     background-color: #ffffff;
     padding: 0;
@@ -581,9 +549,6 @@ body {
     border-top: none;
 }
 
-/* ==========================================================================
-   7. ФУТЕР
-   ========================================================================== */
 .main-footer {
     background-color: #05070a; 
     color: #ffffff;
@@ -682,11 +647,7 @@ img {
     height: auto;
 }
 
-/* ==========================================================================
-   8. АДАПТИВНІ СТИЛІ ДЛЯ МОБІЛЬНИХ ПРИСТРОЇВ (max-width: 768px)
-   ========================================================================== */
 @media (max-width: 768px) {
-    /* Шапка сайту */
     .main-header {
         padding: 15px 20px;
     }
@@ -709,7 +670,6 @@ img {
         border-bottom: 1px solid #e0e0e0;
     }
 
-    /* Головний банер (Складається в один стовпчик) */
     .hero-single-banner {
         flex-direction: column;
         height: auto;
@@ -742,7 +702,6 @@ img {
         letter-spacing: 1px;
     }
 
-    /* горизонтальні категорії (ПРОКРУТКА ВБІК ПРАЦЮЄ ТУТ) */
     .horizontal-categories {
         padding: 15px;
         gap: 12px;
@@ -750,9 +709,9 @@ img {
     }
 
     .cat-card {
-        flex: 0 0 75vw; /* Кожне фото займає 75% ширини екрана мобільного */
+        flex: 0 0 75vw; 
         min-width: 240px;
-        scroll-snap-align: center; /* Центрує картку при прокрутці */
+        scroll-snap-align: center; 
     }
 
     .cat-card-label {
@@ -764,7 +723,6 @@ img {
         font-size: 18px;
     }
 
-    /* Сітка товарів (Стає 2 в ряд) */
     .product-grid {
         display: grid;
         grid-template-columns: repeat(2, 1fr); 
@@ -789,10 +747,9 @@ img {
 
     .badge.club {
         left: 10px;
-        top: 35px; /* Бейдж Club зміщується під New, не перекриваючи його */
+        top: 35px; 
     }
 
-    /* Промо блоки (один під одним) */
     .promo-banners {
         flex-direction: column; 
         padding: 20px 15px;
@@ -804,7 +761,6 @@ img {
         min-height: 400px; 
     }
 
-    /* Зменшуємо банер знижок */
     .discount-banner h3 {
         font-size: 38px;
     }
@@ -813,13 +769,13 @@ img {
         font-size: 16px;
     }
 
-    /* СЕРТИФІКАТ НА МОБІЛЬНОМУ (КОМПАКТНИЙ ТА БЕЗ ДІРОК) */
+
     .certificate-banner {
-        padding: 15px 0; /* Прибираємо бічні зазори */
+        padding: 15px 0; 
     }
 
     .certificate-content {
-        max-width: 350px; /* Робить сертифікат маленьким і акуратним, як ви хотіли */
+        max-width: 350px; 
     }
 
     .top-section {
@@ -860,14 +816,12 @@ img {
         font-size: 10px;
     }
 
-    /* Кнопки зворотного зв'язку */
     .btn-view, .btn-callback {
         width: 100%;
         box-sizing: border-box;
         text-align: center;
     }
 
-    /* Футер на мобільному */
     .footer-container {
         flex-direction: column;
         padding: 20px 10px;
@@ -878,8 +832,7 @@ img {
         margin-bottom: 30px;
     }
 }
-/* Базові глобальні налаштування */
-/* Базові глобальні налаштування */
+
 * {
     margin: 0;
     padding: 0;
@@ -894,7 +847,6 @@ body {
     overflow-x: hidden;
 }
 
-/* ШАПКА САЙТУ */
 .header {
     background: #ffffff;
     border-bottom: 1px solid #f2f2f2;
@@ -953,7 +905,6 @@ body {
     text-decoration: none;
 }
 
-/* МЕНЮ КАТЕГОРІЙ — РОЗТЯГНУТЕ ДО ЛІВОГО КРАЮ */
 .main-nav {
     border-top: 1px solid #f9f9f9;
     background: #fff;
@@ -994,7 +945,6 @@ body {
     color: #ff4d4d;
 }
 
-/* ЗАГОЛОВОК СТОРІНКИ */
 .page-header {
     text-align: center;
     padding: 30px 15px 10px;
@@ -1006,7 +956,6 @@ body {
     letter-spacing: 0.5px;
 }
 
-/* СТИЛЬНИЙ ПРОМО-БАНЕР (ЯК НА ОРИГІНАЛІ) */
 .promo-banner-section {
     padding: 20px 40px;
     background: #fff;
@@ -1061,7 +1010,6 @@ body {
     transform: scale(1.05);
 }
 
-/* ШВИДКІ ФІЛЬТРИ */
 .filters-section {
     padding: 0 15px 20px;
 }
@@ -1098,10 +1046,9 @@ body {
     color: #111;
 }
 
-/* СІТКА ТОВАРІВ — БЕЗ ВІДСТУПІВ ПО БОКАХ */
 .products-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr); /* 3 колонки для годинників на ПК */
+    grid-template-columns: repeat(3, 1fr); 
     gap: 0px;
     width: 100vw;
     margin: 0;
@@ -1109,7 +1056,6 @@ body {
     border-top: 1px solid #f2f2f2;
 }
 
-/* КАРТКА ТОВАРУ */
 .product-card {
     background: #fff;
     position: relative;
@@ -1270,7 +1216,6 @@ body {
     background: #8cb17d;
 }
 
-/* ВІДЖЕТИ */
 .call-widget, .chat-widget {
     position: fixed;
     bottom: 20px;
@@ -1301,7 +1246,6 @@ body {
     transform: scale(1.08);
 }
 
-/* ================= МОБІЛЬНА АДАПТАЦІЯ ================= */
 @media (max-width: 768px) {
     .search-bar {
         display: none;
@@ -1316,7 +1260,6 @@ body {
         font-size: 22px;
     }
 
-    /* Адаптація промо-банера під телефони */
     .promo-banner-section {
         padding: 15px 15px;
         margin-bottom: 15px;
@@ -1342,7 +1285,6 @@ body {
         gap: 10px;
     }
 
-    /* 2 акуратні колонки товарів без бокових відступів на екрані */
     .products-grid {
         grid-template-columns: repeat(2, 1fr);
         width: 100vw;
